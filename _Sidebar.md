@@ -6,10 +6,10 @@
    4. [Steam Page Study](Inspiration#steam-page-study)
 2. [Motivation](Motivation)
    1. [Excitement](Motivation#what-makes-your-heart-rate-increase)
-3. The Core Game Loop
-   1. The Loop
-   2. The Primary Mechanic
-   3. FUM (Familiar, Unique, Mo)
+3. [The Core Game Loop](The-Core-Game-Loop)
+   1. [The Loop](The-Core-Game-Loop#the-loop)
+   2. [The Primary Mechanic](The-Core-Game-Loop#the-primary-mechanic)
+   3. [FUM (Familiar, Unique, Mo)](The-Core-Game-Loop#what-makes-this-mechanic-and-ultimately-the-game-loop-sticky)
 4. Game Overview
    1. Title
    2. Super Short Description
