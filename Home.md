@@ -1,1 +1,38 @@
-Welcome to the SailorStrike wiki!
+1. Inspiration
+   1. Games
+   2.  Trailers
+   3. Core Game Loop Study
+   4. Steam Page Study
+2. Motivation
+   1. Excitement
+3. The Core Game Loop
+   1. The Loop
+   2. The Primary Mechanic
+   3. FUM (Familiar, Unique, Mo)
+4. Game Overview
+   1. Title
+   2. Super Short Description
+   3. Short Description
+   4. Long Description
+   5. Plot
+   6. Characters
+   7. Genre
+   8. Target Audience
+   9. Rewards
+   10. Punishments
+   11. Other Gameplay Mechanics
+   12. Level Design
+   13. Music
+   14. Control Scheme
+5. The Stop & Stare Factor
+   1. Color Palette
+   2. Atmosphere
+   3. Sample Art
+6. Don't Quit
+   1. Visualizing Success
+   2. Visualizing Failure
+   3. Scope
+7. Prototype Extension
+   1. Extend your current prototype
+8. The Schedule
+   1. Launch Date
