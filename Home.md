@@ -4,4 +4,4 @@
 
 ## Credits
 
-Credit for the Game Design Document goes to Thomas Brush and his [//FULLTIMEGAMEDEV](https://www.fulltimegamedev.com/) course.
+Credit for the Game Design Document Template goes to Thomas Brush and his [//FULLTIMEGAMEDEV](https://www.fulltimegamedev.com/) course.
