@@ -4,8 +4,8 @@
    2. [Trailers](Inspiration#trailer-study)
    3. [Core Game Loop Study](Inspiration#core-game-loop-study)
    4. [Steam Page Study](Inspiration#steam-page-study)
-2. Motivation
-   1. Excitement
+2. [Motivation](Motivation)
+   1. [Excitement](Motivation#what-makes-your-heart-rate-increase)
 3. The Core Game Loop
    1. The Loop
    2. The Primary Mechanic
