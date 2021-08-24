@@ -1,9 +1,9 @@
 0. Home
 1. [Inspiration](Inspiration)
    1. [Games](Inspiration#what-games-inspire-you)
-   2. Trailers
-   3. Core Game Loop Study
-   4. Steam Page Study
+   2. [Trailers](Inspiration#trailer-study)
+   3. [Core Game Loop Study](Inspiration#core-game-loop-study)
+   4. [Steam Page Study](Inspiration#steam-page-study)
 2. Motivation
    1. Excitement
 3. The Core Game Loop
