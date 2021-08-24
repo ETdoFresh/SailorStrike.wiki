@@ -1,4 +1,4 @@
-0. Home
+0. [Home](.)
 1. [Inspiration](Inspiration)
    1. [Games](Inspiration#what-games-inspire-you)
    2. [Trailers](Inspiration#trailer-study)
