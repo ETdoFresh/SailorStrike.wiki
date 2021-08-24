@@ -1,38 +1,38 @@
 1. Inspiration
-  a. Games
-  b. Trailers
-  c. Core Game Loop Study
-  d. Steam Page Study
+   1. Games
+   2.  Trailers
+   3. Core Game Loop Study
+   4. Steam Page Study
 2. Motivation
-  a. Excitement
+   1. Excitement
 3. The Core Game Loop
-  a. The Loop
-  b. The Primary Mechanic
-  c. FUM
+   1. The Loop
+   2. The Primary Mechanic
+   3. FUM (Familiar, Unique, Mo)
 4. Game Overview
-  a. Title
-  b. Super Short Description
-  c. Short Description
-  d. Long Description
-  e. Plot
-  f. Characters
-  g. Genre
-  h. Target Audience
-  i. Rewards
-  j. Punishments
-  k. Other Gameplay Mechanics
-  l. Level Design
-  m. Music
-  n. Control Scheme
+   1. Title
+   2. Super Short Description
+   3. Short Description
+   4. Long Description
+   5. Plot
+   6. Characters
+   7. Genre
+   8. Target Audience
+   9. Rewards
+   10. Punishments
+   11. Other Gameplay Mechanics
+   12. Level Design
+   13. Music
+   14. Control Scheme
 5. The Stop & Stare Factor
-  a. Color Palette
-  b. Atmosphere
-  c. Sample Art
+   1. Color Palette
+   2. Atmosphere
+   3. Sample Art
 6. Don't Quit
-  a. Visualizing Success
-  b. Visualizing Failure
-  c. Scope
+   1. Visualizing Success
+   2. Visualizing Failure
+   3. Scope
 7. Prototype Extension
-  a. Extend your current prototype
+   1. Extend your current prototype
 8. The Schedule
-  a. Launch Date
+   1. Launch Date
