@@ -1,5 +1,5 @@
 0. Home
-1. Inspiration
+1. [Inspiration](Inspiration)
    1. Games
    2.  Trailers
    3. Core Game Loop Study
