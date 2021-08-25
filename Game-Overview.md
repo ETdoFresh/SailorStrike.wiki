@@ -6,7 +6,7 @@
 
 This should be a single sentence (max 10 words!) that states the central conflict of the game, providing a synopsis of the plot and also the emotional “hook” to catch the players’ attention. 
 
-| Loot  and dominate the seas in this battle royal. |
+| Find materials, craft your ship, and dominate the seas! |
 | ------------------------------------------------- |
 
 👆 **An awesome subtitle is  specific, to the point, and steals the audience’s attention.**  
@@ -32,7 +32,7 @@ Get **subtitle inspiration** by checking out various Kickstarter projects, and r
 - Communicate the essential **appeal** of your game
 - Save details regarding your game’s story and setting for your longer description
 
-| What  if water covered the entire earth? Fight on the seas and seek treasures on  land (m) in this naval battle royal (g). Customize your characters and vessels and go to  war. Team up with your friends via online multiplayer and be the last crew  standing in this top-down stylized low-poly 3d game (a)! |
+| With no land in sight, you find yourself on an island. You are not alone. Explore, craft, and head for the seas to survive **(m)** in this naval battle royale **(g)**. Customize your characters and vessels and go to war. Team up with your friends via online multiplayer and be the last crew standing in this top-down stylized low-poly 3d game **(a)**! |
 | ------------------------------------------------------------ |
 
 👆 **Here are some awesome examples of short descriptions that include genre (g), mechanics (m), and appeal (a):**
@@ -51,7 +51,7 @@ According to Steam, you should:
 
 “Use this space to describe your Game. Typically it is a good idea to start with a brief overview--if customers read nothing else, it should give them a pretty good idea of what your Game is about. Then you can go into more detail, add a list of key features, and whatever else you feel is relevant to describing your product.” 
 
-| The  Earth has been overtaken by water. Was it the ice caps? Was it an asteroid hit?  Or was it a higher power? These are important questions to answer, but no  time for that right now! You fist must survive! It’s every man, woman, and  child for himself out on the sea. Start off as a sailor with a modest vessel.  Seek treasures and parts to upgrade your ship. Find bigger crews, construct bigger  vessels, and dominate the seas. Maybe you’ll find the answers you seek along  the way.<br /><br />Create and customize your character and vessel. Show the world  who you are.<br />Sessions last on average 20 minutes (or somewhere between a few  minutes to an hour, depending how well you are doing)<br /><br />Succeed  by exploring, interacting, and attacking. Should the unfortunate happen, there  can be honor in going down with the ship. But sometimes surviving is more  important. When your vessel sinks, swim underwater and get to safety. Rebuild  and maybe you can get back into the fight and still be victorious! |
+| With no land in sight, you find yourself on an island. You are not alone. Start off with nothing but yourself and your need to survive. There is a storm closing in. You need to find materials, avoid dangerous wild life, and get yourself off the island. Seek treasures and parts to upgrade your ship. Find bigger crews, construct bigger vessels, and dominate the seas. Maybe you’ll find the answers you seek along  the way.<br /><br />Create and customize your character and vessel. Show the world  who you are.<br />Sessions last on average 20 minutes (or somewhere between a few  minutes to an hour, depending how well you are doing)<br /><br />Succeed  by exploring, interacting, and attacking. Should the unfortunate happen, there can be honor in going down with the ship. But sometimes surviving is more important. When your vessel sinks, swim underwater and get to safety. Rebuild and maybe you can get back into the fight and still be victorious! |
 | ------------------------------------------------------------ |
 
 👆 Check out [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/), [Celeste](https://store.steampowered.com/app/504230/Celeste/), and [Cuphead](https://store.steampowered.com/app/268910/Cuphead/) for some awesome description examples!
@@ -62,37 +62,41 @@ Let’s talk about the plot! This is primarily about your story, although you sh
 
 | Element | Description |
 | ------- | -------------------------------------------------- |
-| Hook    | The  Earth is covered with water. What happened!?! |
-| Setting | Somewhere,  Earth [Ocean filled with islands]      |
-| Protagonist |Your  avatar that you create! Represent yourself.|
-| Antagonist | Mystery  and others players. The truth is, I want a noble society/organization with  the best intention be responsible for the demise of Earth. |
-| Struggle | Everyone  trying to be the most powerful. |
-| The Black Box | Is it  your story that gets incorporated into the bigger fabric of the game? Only  time will tell. |
-| Gameplay Relation | The  players are competing for score which is represented in terms of kills but  also story points. The more story points, the higher chance your character  will be included in the next episode of the story. |
+| Hook    | Can you survive chaos!? Are you stronger than the world around you!? |
+| Setting | Island World      |
+| Protagonist | You are the avatar that you create! Represent yourself. |
+| Antagonist | Mystery and others players. The truth is, I want a noble society/organization with the best intention be responsible for the demise of Earth. [future story, maybe] |
+| Struggle | Everyone trying to be the most powerful. |
+| The Black Box | Is it your story that gets incorporated into the bigger fabric of the game? Only time will tell. |
+| Gameplay Relation | The players are competing for score which is represented in terms of kills but also story points. The more story points, the higher chance your character  will be included in the next episode of the story. |
 
 Now that you’ve broken down each element, it’s time to **combine them all** into a single paragraph explaining our plot:
 
-The Earth has been overtaken by water. People  everywhere are trying to figure out what happened. But hey, it’s a fresh slate. Everyone gets to start  from scratch to become the most powerful person or crew on the seas.
+Initially, the game starts off with little to no story. It's just simply a battle royale. However, after a couple months...
 
-Post  Season 1/Alpha: The top (10) players discover what has happened. Top story  players (10) have been part of the secret society XYZ! They were trying to  solve the worlds biggest threats: Climate change, Energy Crisis, and Food  Shortage. A device called “The Super Moleculizer” was being prototyped.  However, the device caused a tear in the space time continuum causing another  dimension’s entire ocean being dumped in our ocean covering the entire  planet’s surface with water. [Include some of back story of each of the  players]
+The Earth has been overtaken by water. People everywhere are trying to figure out what happened. But hey, it’s a fresh slate. Everyone gets to start  from scratch to become the most powerful person or crew on the seas.
 
-Post  Season 2: There has been a discovery by top (10) players. They worked  together to reverse the device using time manipulation. It seems to work, but  can only work on reversing events caused by the super moleculizer. During  final testing, 10 members from secret society XYZ stole the device. But why?  The planet needs to return to normal, right?!
+Post  Season 1/Alpha: The top (10) players discover what has happened. Top story players (10) have been part of the secret society XYZ! They were trying to solve the worlds biggest threats: Climate change, Energy Crisis, and Food Shortage. A device called “The Super Moleculizer” was being prototyped. However, the device malfunctioned, and started a chain reaction of air being converted to water. After the sea level grew too high, it stopped, and now the planet is mostly water! (Introduce new island(s) with materials and story)
 
-Post  Season 3: The secret society in growing. The top 10 players left the secret  society and have information about why the time reverser was stolen. It was foretold  that the time reverser would be created, but would cause havoc to the entire  earth. The earth must stay covered in water. Actions taken to undo the  mistakes of the past would only lead to certain death. Actions must be taken  to move your society forward.
+Post  Season 2: There has been a discovery by top (10) players. They worked together to reverse the device using time manipulation. It seems to work, but can only work on reversing events caused by the super moleculizer. During  final testing, 10 members from secret society XYZ stole the device. But why? The planet needs to return to normal, right?!
+
+Post  Season 3: The secret society in growing. The top 10 players left the secret society and have information about why the time reverser was stolen. It was foretold  that the time reverser would be created, but would cause havoc to the entire  earth. The earth must stay covered in water. Actions taken to undo the  mistakes of the past would only lead to certain death. Actions must be taken  to move your society forward.
 
 Post  Season 4: Side story based on all the stories we collected 😊
 
 Post  Season 5: Side story based on all the stories we collected 😊
 
-Post  Season 6: The secret society has been dismantled by Top 10 players. Secret  society members valiantly fought the rebels, but could not secure the time  reverser. The final tests were done, and now it was time to use the Time  Reverser. When used, a tear in time and space occurred, and all the water  dumped outside of earth, and land was once again revealed…. Butttttt, all  life and water were sucked back into a different time… Season 1 time! Dammit,  what do we do now?  
+Post  Season 6: The secret society has been dismantled by Top 10 players. Secret  society members valiantly fought the rebels, but could not secure the time  reverser. The final tests were done, and now it was time to use the Time Reverser. When used, a tear in time and space occurred, and all the water dumped outside of earth, and land was once again revealed…. Butttttt, all life and water were sucked back into a different time… Season 1 time! Dammit,  what do we do now?
+
+So, really, a crazy long winded story that is extra to the game. My first and true goal is to get the battle royale done. Then, I'll work on revamping this story.
 
 ## CHARACTERS
 
 | THE PROTAGONIST |        |
 | --------------- | ------ |
 | Overview        | Custom |
-| The Flaw | Weak  to begin with |
-| The Struggle | Lack  of knowledge of the world |
+| The Flaw | Weak to begin with |
+| The Struggle | Lack of knowledge of the world |
 
 **The Flaw**
 
@@ -126,8 +130,8 @@ List out the primary and secondary genre using the large list below! Be sure to 
 
 | Genre                      | Description                                                  |
 | -------------------------- | ------------------------------------------------------------ |
-| Primary Genre              | Top-Down Naval Combat Game<br />*Add wiki definition here*   |
-| Secondary Genre (optional) | Top-Down Adventurer Exploration<br />*Add wiki definition here* |
+| Primary Genre              | Top-Down Naval Battle-Royale<br />*Battle royal (plural battles royal, also royale[1]) traditionally refers to a fight involving many combatants that is fought until only one fighter remains standing.*   |
+| Secondary Genre (optional) | Top-Down Adventurer Exploration<br />*A An action game is a video game genre that emphasizes physical challenges, including hand–eye coordination and reaction-time. An adventure game is a video game in which the player assumes the role of a protagonist in an interactive story driven by exploration and/or puzzle-solving.* |
 
 | Genre Example List                                           |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
