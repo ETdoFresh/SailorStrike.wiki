@@ -9,7 +9,7 @@
 3. [The Core Game Loop](The-Core-Game-Loop)
    1. [The Loop](The-Core-Game-Loop#the-loop)
    2. [The Primary Mechanic](The-Core-Game-Loop#the-primary-mechanic)
-   3. [FUM (Familiar, Unique, Mo)](The-Core-Game-Loop#what-makes-this-mechanic-and-ultimately-the-game-loop-sticky)
+   3. [FUM (Familiar, Unique, Memorable)](The-Core-Game-Loop#what-makes-this-mechanic-and-ultimately-the-game-loop-sticky)
 4. [Game Overview](Game-Overview)
    1. [Title](Game-Overview#game-title)
    2. [Super Short Description](Game-Overview#super-short-description)
