@@ -1,4 +1,4 @@
-GAME TITLE
+## GAME TITLE
 
 **Sailor Strike**
 
