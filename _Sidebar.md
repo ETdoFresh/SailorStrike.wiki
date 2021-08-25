@@ -25,10 +25,10 @@
    12. [Level Design](Game-Overview#level-design)
    13. [Music](Game-Overview#music)
    14. [Control Scheme](Game-Overview#control-scheme)
-5. The Stop & Stare Factor
-   1. Color Palette
-   2. Atmosphere
-   3. Sample Art
+5. [The Stop & Stare Factor](The-Stop-&-Stare-Factor)
+   1. [Color Palette](The-Stop-&-Stare-Factor#color-palette)
+   2. [Atmosphere](The-Stop-&-Stare-Factor#atmosphere)
+   3. [Sample Art](The-Stop-&-Stare-Factor#sample-art)
 6. Don't Quit
    1. Visualizing Success
    2. Visualizing Failure
