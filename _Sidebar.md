@@ -29,11 +29,11 @@
    1. [Color Palette](The-Stop-&-Stare-Factor#color-palette)
    2. [Atmosphere](The-Stop-&-Stare-Factor#atmosphere)
    3. [Sample Art](The-Stop-&-Stare-Factor#sample-art)
-6. Don't Quit
-   1. Visualizing Success
-   2. Visualizing Failure
-   3. Scope
-7. Prototype Extension
-   1. Extend your current prototype
-8. The Schedule
-   1. Launch Date
+6. [Don't Quit](Don't-Quit)
+   1. [Visualizing Success](Don't-Quit#visualizing-success)
+   2. [Visualizing Failure](Don't-Quit#visualizing-failure)
+   3. [Scope](Don't-Quit#scope)
+7. [Prototype Extension](Prototype-Extension)
+   1. [Extend your current prototype](Prototype-Extension#extend-your-current-prototype)
+8. [The Schedule](The-Schedule)
+   1. [Launch Date](The-Schedule#launch-date)
