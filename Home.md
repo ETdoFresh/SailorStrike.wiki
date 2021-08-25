@@ -1,6 +1,6 @@
-![Social Image](https://repository-images.githubusercontent.com/320898687/9659ec5e-47a0-42c6-970a-a097213c7723)
-
 # Game Design Document for Sailor Strike
+
+![Social Image](https://repository-images.githubusercontent.com/320898687/9659ec5e-47a0-42c6-970a-a097213c7723)
 
 3d Top-down Action-Crafting Naval Battle-Royale
 
