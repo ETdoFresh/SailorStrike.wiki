@@ -10,10 +10,10 @@ This should be a single sentence (max 10 words!) that states the central conflic
 | ------------------------------------------------- |
 
 👆 **An awesome subtitle is  specific, to the point, and steals the audience’s attention.**  
-✓ “A prehistoric dyno racing game.”
-✓ “Fight your friends as a mega-mech made from trash.”
-✓ “Race through an infinite sandbox world.”
-✓ “A metroidvania about a lonely boy lost in a coma.”  
+✓ “A prehistoric dyno racing game.”  
+✓ “Fight your friends as a mega-mech made from trash.”  
+✓ “Race through an infinite sandbox world.”  
+✓ “A metroidvania about a lonely boy lost in a coma.”
 
 **A bad subtitle is  vague, wandering, and boring:**
 ✗  “A game about a boy in a mysterious world.”  
