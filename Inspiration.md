@@ -6,9 +6,9 @@ Name **three or more games** that you are currently inspired by, and that you fe
 
 | Game Name                                                    | Why Does This Game Inspire You? Anything Goes!               |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| Asteroids<br />[Steam Page Link](https://store.steampowered.com/app/669830/Asteroids_Millennium/) | The familiar controls. The simplistic gameplay.  Scoring/progression system that separates the casual players from the best. |
-| Fortnite<br />[Steam Page Link](https://www.epicgames.com/store/en-US/product/fortnite/home) | Small, concentrated sessions with massive amounts of  player. Stormy borders. There can be only one! |
-| Blaster Master<br />[Steam Page Link](https://store.steampowered.com/app/1034900/Blaster_Master_Zero/) | You are not solely your vehicle. You are an individual  piloting a vehicle. You can survive even if your vehicle does not (although unlikely :P) |
+| Asteroids<br />[Steam Page Link](https://store.steampowered.com/app/669830/Asteroids_Millennium/) | The familiar controls. The simplistic gameplay. Scoring/progression system that separates the casual players from the best. And at a nice arcade pace (not too slow, not too fast) |
+| Fortnite<br />[Steam Page Link](https://www.epicgames.com/store/en-US/product/fortnite/home) | 10-30 minute sessions with massive amounts of player. Stormy borders! Victory can be achieved in many ways (hiding, offensive, defensive, etc) |
+| Blaster Master<br />[Steam Page Link](https://store.steampowered.com/app/1034900/Blaster_Master_Zero/) | You are not solely your vehicle. You are an individual piloting a vehicle. You can survive even if your vehicle does not (although unlikely :P) |
 
 ## TRAILER STUDY
 
