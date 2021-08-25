@@ -9,7 +9,7 @@ Using [Coolors.co](https://coolors.co/palettes/trending), find some colors that 
 
 ![image-20210824215426607](images/image-20210824215426607.png)
 
-Original: https://coolors.co/07004d-2d82b7-9e724d-f3dfbf-5f3922. 
+Original: https://coolors.co/07004d-2d82b7-9e724d-f3dfbf-5f3922  
 Updated: https://coolors.co/ff6b35-f7c59f-efefd0-004e89-1a659e
 
 ## ATMOSPHERE
