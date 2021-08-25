@@ -16,4 +16,8 @@ First, let’s paste in our Primary Game Mechanic from Part 3 so we can referenc
 | Ex: Triple the amount of stars emitted from enemies if you punch and  destroy them in less than five seconds. |
 | Ex: Fire blast shoots from kick!                             |
 | Ex: Punching and breaking clocks ensures the speed of the time scale  resets back to normal! |
+|                                                              |
+|                                                              |
+|                                                              |
+|                                                              |
 
