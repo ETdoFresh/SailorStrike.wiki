@@ -2,7 +2,7 @@
 
 Describe the general color palette and tone of your game. Is it dark, vibrant, low saturation, intense, etc? 
 
-| Write  your color palette description here. |
+| I want the player to feel, beach, sun, sand, water vibes from the palette |
 | ------------------------------------------- |
 
 Using [Coolors.co](https://coolors.co/palettes/trending), find some colors that really resonate with you, and that you can imagine being present in your game’s cover art! Then, right click on each square below and choose “Table Properties”. Go to “Cell Background Color”, and click on the Plus Icon. Paste in your color codes in each swatch below. This doesn’t mean you can’t use other colors in your game. But rather, think about the three colors that really represent your game!
