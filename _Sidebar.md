@@ -10,21 +10,21 @@
    1. [The Loop](The-Core-Game-Loop#the-loop)
    2. [The Primary Mechanic](The-Core-Game-Loop#the-primary-mechanic)
    3. [FUM (Familiar, Unique, Mo)](The-Core-Game-Loop#what-makes-this-mechanic-and-ultimately-the-game-loop-sticky)
-4. Game Overview
-   1. Title
-   2. Super Short Description
-   3. Short Description
-   4. Long Description
-   5. Plot
-   6. Characters
-   7. Genre
-   8. Target Audience
-   9. Rewards
-   10. Punishments
-   11. Other Gameplay Mechanics
-   12. Level Design
-   13. Music
-   14. Control Scheme
+4. [Game Overview](Game-Overview)
+   1. [Title](Game-Overview#game-title)
+   2. [Super Short Description](Game-Overview#super-short-description)
+   3. [Short Description](Game-Overview#short-description)
+   4. [Long Description](Game-Overview#long-description)
+   5. [Plot](Game-Overview#plot)
+   6. [Characters](Game-Overview#characters)
+   7. [Genre](Game-Overview#genre)
+   8. [Target Audience](Game-Overview#target-audience)
+   9. [Rewards](Game-Overview#gameplay-rewards)
+   10. [Punishments](Game-Overview#punishments)
+   11. [Other Gameplay Mechanics](Game-Overview#other-gameplay-mechanics)
+   12. [Level Design](Game-Overview#level-design)
+   13. [Music](Game-Overview#music)
+   14. [Control Scheme](Game-Overview#control-scheme)
 5. The Stop & Stare Factor
    1. Color Palette
    2. Atmosphere
