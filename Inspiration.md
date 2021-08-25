@@ -16,7 +16,7 @@ Now it’s time to study the **games’ trailers**. Using the three games above,
 
 | Game Name                                                    | Why Does It Hook The Audience Immediately?                   |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| Asteroids<br />[Trailer Link](https://www.youtube.com/watch?v=n5rjJ6xwlvE) | Short Trailer. Shows game play which looks nice. Ask some questions  about surviving. |
+| Asteroids<br />[Trailer Link](https://www.youtube.com/watch?v=n5rjJ6xwlvE) | Tense music. Assumes audience knows about Asteroids. Talk about improved features. |
 | Fortnite c2s5<br />[Trailer Link](https://www.youtube.com/watch?v=YHsdYu8RRSI) | Cool intro of people. World is shown right when the trailer loads.  Then details about each character. And then call players to come play. |
 | Blaster Master Zero<br />[Trailer Link](https://www.youtube.com/watch?v=QXjXTbYQq5s) | Adventurous High Energy Music/1st level of game. Shows  unique mechanic Popping out the tank. Going into Cave. It’s a platformer.  It’s a top down adventure. It’s both! Looks like some serious skill is required  to complete this adventure! Trailer itself is not that great. But the  gameplay is nostalgic and familiar. |
 | Never Song<br />[Trailer Link](https://www.youtube.com/watch?v=QXjXTbYQq5s) | I wanted to analyze this trailer too. A dark somber voice and visuals  starts trailer. Music fills to a brighter track accompanies game play. Voice tracks play over. Some lines from the game. |
